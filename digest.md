@@ -3211,3 +3211,53 @@ HKUDS 的 CLI-Hub 项目，关注 agent 与工具/CLI 集成的接口层思路�
 
 ---
 **今日主线**：Agent 可靠性与编排工程化（状态机约束、跨工具复用、监控评估偏差）+ LLM 架构/推理效率的理论与实践推进。
+
+
+## 2026-11-29 · 📡 今日 AI 播报
+
+# 📰 今日 AI 播报
+
+**1. 监控器评测存在系统性偏差风险（agent 安全必读）**
+《Attack Policy Selection can Mislead Monitor Evaluators》揭示在 AI agent 监控评测中，攻击策略的选择会系统性扭曲假阴性率——做 agent 安全与监控评估的研究者需要警惕这一评测陷阱。
+
+**2. 循环 Transformer 架构新机制**
+《Mixture-of-Loops Transformer》提出跨循环共享层的新信息传递机制，提升循环 Transformer 的表达-效率前沿，与 LLM 架构设计直接相关。
+
+**3. Tokenisation 的理论硬下界**
+《Tokenisation is not in APX》证明 tokenisation 目标不存在常数近似多项式算法，为 LLM 分词器的理论极限给出硬性下界。
+
+**4. 难题推理轨迹多样化采样**
+《Diverse Alternative Reasoning Traces for Hard Math Problems》针对难题采样稀疏问题生成多样化替代推理轨迹，可用于 LLM 推理训练与上下文构造。
+
+**5. 多用户语音 agent 评测空白被补足**
+《μ-Bench》推出面向共享空间多用户语音 agent 的联合任务完成基准，覆盖权限与隐私约束，填补 agent 评测空白。
+
+**6. 用状态机约束 agent 行为（开源）**
+Statewright 用可视化状态机约束 AI agent 行为，把 agent 可靠性问题转化为可调试的状态建模，而非依赖提示词玄学。
+
+**7. 多 agent 系统可视化 IDE（开源）**
+Rowboat 是开源多 agent 系统 IDE，把 agent 定义、协作、调试做成可视化开发环境，直接对应 agent 工程化落地。
+
+**8. 自带 RAG 的开源聊天底座（开源）**
+Onyx 是开源聊天 UI，自带 RAG 与连接器、可直接接 LLM 做知识库问答，是搭 agent 前端/检索层的现成底座。
+
+**9. 跨工具 agent 定义复用（开源）**
+wshobson/agents 用 Markdown 一次编写、再由生成器适配 Claude Code、Codex CLI、Cursor 等多种编码代理，含校验与评估，适合跨工具 agent 定义与上下文复用。
+
+**10. 让软件"agent 原生"的 CLI-Hub（开源）**
+HKUDS/CLI-Anything 为 LLM agent 提供统一命令行接入方式，值得看它如何把外部工具封装成 agent 可调用的上下文接口。
+
+**11. 多源检索融合 agent 技能（开源）**
+mvanhorn/last30days-skill 跨 Reddit、X、YouTube、HN、Polymarket 和网页检索任意主题并合成有依据摘要，适合参考多源 RAG 与检索结果融合设计。
+
+**12. MCP 接入生产力工具案例（开源）**
+zhouxuoka/autoclip 是本地优先的开源 AI 视频剪辑工具，同时提供 MCP server，可自动剪长视频为短视频并生成字幕、封面和文案。
+
+**13. 学术研究长链路技能编排（开源）**
+Imbad0202/academic-research-skills 面向 Claude Code 的学术研究流程，覆盖调研、写作、评审、修订到定稿，可看 agent 如何用技能包编排长链路研究上下文。
+
+**14. CI/CD 运维排障 agent（开源）**
+Tracer-Cloud/opensre 是面向 CI/CD 可靠性的开源 agent，关注 agent 在运维排障场景中的上下文采集与行动闭环。
+
+---
+*共 14 条：论文 5 篇（侧重 agent 安全、架构与理论），开源项目 9 个（侧重 agent 工程化与落地工具）。*
