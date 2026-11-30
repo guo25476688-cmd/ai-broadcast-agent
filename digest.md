@@ -3261,3 +3261,44 @@ Tracer-Cloud/opensre 是面向 CI/CD 可靠性的开源 agent，关注 agent 在
 
 ---
 *共 14 条：论文 5 篇（侧重 agent 安全、架构与理论），开源项目 9 个（侧重 agent 工程化与落地工具）。*
+
+
+## 2026-11-30 · 📡 今日 AI 播报
+
+# 📰 今日 AI Agent 播报
+
+**1. MultiVerse：面向真实任务委派的可信工具调用基准**
+覆盖多服务、连续工具调用场景，重点评测 agent 在指令不完整/受限时的澄清与遵从行为，是 tool-use agent 可靠性评测的必读参考。
+http://arxiv.org/abs/2611.37957v1
+
+**2. COMPASS：打通 Agent 推理与灵巧操作策略**
+用 VLM agent 理解模糊指令、做任务规划，再编译为底层可执行策略，是连接 agentic reasoning 与底层控制的代表性工作。
+http://arxiv.org/abs/2611.37941v1
+
+**3. PocketRL：单张 RTX 5090 训练 7B 模型的 RL 方案**
+低成本、低显存的 RLVR 训练，单卡即可完成 7B 模型后训练，大幅降低 agent/LLM 强化学习研究的算力门槛。
+http://arxiv.org/abs/2611.37942v1
+
+**4. CLI-Anything：把任意软件变成 agent-native CLI**
+直击 agent 工具接入问题，可作为 MCP 之外"工具层"设计的对照参考。
+
+**5. Statewright：用可视化状态机约束 agent 行为路径**
+以状态机提升 agent 可靠性，对做 agent 编排与可靠性设计的人值得一看。
+
+**6. Claude-BugHunter：把领域知识打包进 Claude Code**
+将 85 个技能、681 条漏洞报告模式封装为 skill bundle，是研究 agent 承载领域知识（技能库 + slash commands）的高密度样本。
+
+**7. Rowboat：多 agent 系统开源 IDE**
+直接对应 agent 开发工作流，适合评估多 agent 构建与调试工具链。
+
+**8. wshobson/agents：跨平台 agent/skill 插件集**
+一次 Markdown 编写、经生成器适配 Claude Code/Cursor/Copilot 等多工具，适合参考跨平台 agent 配置与 evals 的组织方式。
+
+**9. last30days-skill：跨平台检索合成摘要的 agent skill**
+跨 Reddit/X/YouTube/HN 检索并生成带依据摘要，是 RAG/联网检索型 agent 的轻量落地范例。
+
+**10. minimind：两小时从零训练 64M 小模型**
+低成本理解 LLM 训练全流程，为 context/agent 实验提供可控底座。
+
+---
+*其余（Onyx、autoclip）因重要性相对较低归入备选，可另行查阅。*
