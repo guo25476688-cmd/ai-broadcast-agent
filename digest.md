@@ -3334,3 +3334,34 @@ http://arxiv.org/abs/2611.37942v1
 
 ---
 *共 14 条 · 按重要性排序 · 已去重合并*
+
+
+## 2026-12-02 · 📡 今日 AI 播报
+
+# 📰 今日 Agent 与 AI 工程播报
+
+## 🔬 研究前沿
+
+- **Freehand：通用方法正在取代手写 Agent Harness** — "苦涩的教训"降临 agent 架构：论证通用方法正逐步取代对手写 harness 的过度干预（prompt 硬编码流程、工具约束等），对 agent 设计有直接指导意义。[arxiv.org/abs/2612.02442v1](http://arxiv.org/abs/2612.02442v1)
+
+- **拆解 Agentic Search："定位"与"取证"应分开评估** — 提出 InSite-Bench（802 任务），将搜索 agent 的"定位来源"与"获取证据"拆开评估，便于精准诊断 RAG/搜索 agent 的失败环节。[arxiv.org/abs/2612.02456v1](http://arxiv.org/abs/2612.02456v1)
+
+- **用 LLM 充当环境，评测开放决策能力** — 以 LLM-as-Environment 评测 agent 在模糊决策问题上的长程开放决策，为难以硬编码环境的 agent 评估提供新范式。[arxiv.org/abs/2612.02437v1](http://arxiv.org/abs/2612.02437v1)
+
+- **SpatialPaw：免训练的空间推理委派** — 把多步空间推理外包给规划/工具调用代码，缓解多轮解码与工具延迟，对小 VLM 上的 agent 落地有参考价值。[arxiv.org/abs/2612.02447v1](http://arxiv.org/abs/2612.02447v1)
+
+## 🛠️ 开源与工具
+
+
+
+
+
+
+
+
+## ⚙️ 运维与可观测性
+
+
+
+---
+*共 12 条 · 按"研究 → 开源工具 → 运维"重要性排序*
