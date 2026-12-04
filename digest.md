@@ -3365,3 +3365,49 @@ http://arxiv.org/abs/2611.37942v1
 
 ---
 *共 12 条 · 按"研究 → 开源工具 → 运维"重要性排序*
+
+
+## 2026-12-04 · 📡 今日 AI 播报
+
+# 📰 今日 AI Agent 播报
+
+## 🔧 工具与框架
+
+**Statewright** — 用可视化状态机约束 AI agent 行为，主打 agent 可控性与可靠性，值得关注 LLM agent 落地的读者一看。
+
+**Rowboat** — 开源多 agent 系统 IDE，直接面向 multi-agent 开发与编排场景。
+
+**wshobson/agents** — 把 plugins/agents/skills/commands 用 Markdown 写一次，再通过生成器适配 Claude Code、Codex CLI、Cursor 等多工具，适合做跨 agent 工具的配置与 context 复用。
+
+**HKUDS/CLI-Anything** — 主打让所有软件"agent-native"的 CLI-Hub，关注 agent 通过统一 CLI 接口接入外部工具时可参考。
+
+## 🧠 研究与论文
+
+**Grounded Policy Learning for Computer Use Agents** — 针对多模态 LLM 驱动的 CUA 常出现"动作合理但未与屏幕内容对齐"的问题，提出 grounded policy learning，直接关联 agent 执行可靠性。
+http://arxiv.org/abs/2612.04357v1
+
+**SpatialDarwin: Harness Evolution for Spatial Reasoning** — 用进化式 harness 改进 VLM 空间推理，指出瓶颈在"程序性组合"而非感知，对 agent 推理流程与 context 组织有借鉴价值。
+http://arxiv.org/abs/2612.04338v1
+
+**Inferring cognitive profiles with cognition-conditioned deep inverse planning** — 用认知条件化深度逆规划推断受限理性下的链式决策，适合参考 agent 规划与任务分解建模。
+http://arxiv.org/abs/2612.04336v1
+
+## 🚀 应用与场景
+
+**Nao Labs** — 定位"Cursor for Data"，与数据/上下文工程相关，可看其如何服务分析型 agent。
+
+**mvanhorn/last30days-skill** — 跨 Reddit、X、YouTube、HN 等 15+ 来源做主题研究的 agent skill，可作为 agent 外部信息检索/RAG 式调研的现成范例。
+
+**Tracer-Cloud/opensre** — 面向 CI/CD 可靠性的开源 agent，适合参考 agent 在运维/可观测性场景的任务编排。
+
+**zhouxuoka/autoclip** — 本地优先 AI 长视频剪辑工具并带 MCP server，想看 MCP 在内容生产工具中落地可看。
+
+## 📚 学习与参考
+
+**jingyaogong/minimind** — 两小时从 0 训练 64M 小模型的开源项目，适合快速理解 LLM 训练全流程与最小实验闭环。
+
+**Onyx** — 开源聊天 UI，可作为 RAG/agent 应用的前端接入层参考。
+
+---
+
+*共 13 条 · 按"工具框架 → 研究 → 应用 → 学习"重要性排序*
