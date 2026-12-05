@@ -3411,3 +3411,47 @@ http://arxiv.org/abs/2612.04336v1
 ---
 
 *共 13 条 · 按"工具框架 → 研究 → 应用 → 学习"重要性排序*
+
+
+## 2026-12-05 · 📡 今日 AI 播报
+
+# 📰 今日 AI/Agent 播报
+
+**1. 可视化状态机约束 Agent 行为 — Statewright**
+用状态机建模来提升 AI agent 可靠性，直接对应 agent 可靠性工程，值得借鉴其约束思路。
+
+**2. 100+ 开源 Agent/RAG 应用合集 — awesome-llm-apps**
+高密度的实战样例索引，涵盖 Agents、Agent Skills 与 RAG 应用，快速上手参考。
+
+**3. Agent 式几何感知 — Agentic Geometric Perception**
+将 LLM agent 的动态工具编排引入几何感知（从视觉恢复3D结构与运动），观察 agent 如何替代固定流程式感知管线。
+🔗 http://arxiv.org/abs/2612.06322v1
+
+**4. 经验知识的"学会学习" — Learning to Learn Experiential Knowledge**
+把过往任务轨迹转成可复用的自由文本知识提升后续表现，直接对应 agent 记忆与上下文工程。
+🔗 http://arxiv.org/abs/2612.06319v1
+
+**5. VLA 模型失败预测 — Introspective Features**
+利用注意力权重、value 向量、隐状态等内部信号预测 VLA 失败，对应 agent 自我监控与可靠性。
+🔗 http://arxiv.org/abs/2612.06308v1
+
+**6. 多 Agent 系统开源 IDE — Rowboat**
+面向多 agent 系统的开发环境，适合观察 agent 编排与开发工作流的工程实践。
+
+**7. 端到端外联 Agent 产品化案例 — sellbird**
+基于 Claude/ChatGPT 计划运行的开源外联 agent，覆盖线索发现、邮箱验证、个性化撰写与回复处理。
+🔗 https://github.com/ethanplusai/sellbird
+
+**8. 设计工具接入 MCP — figma/mcp-server-guide**
+Figma MCP server 使用指南，可作为设计工具接入 MCP/agent 工作流的参考。
+🔗 https://github.com/figma/mcp-server-guide
+
+**9. 自安装可观测性 + 自动修 bug — Superlog (YC P26)**
+与 agent/LLM 应用调试与 observability 相关。
+
+**10. Agent 后端 serving 基础设施 — vLLM**
+高吞吐、显存高效的 LLM 推理与服务引擎，部署 RAG/agent 后端常见选择。
+🔗 https://github.com/vllm-project/vllm
+
+---
+*其余条目（Onyx、AIConsole、Airbyte）为前端层/工具链/数据管线类辅助参考，重要性相对靠后，已略。*
