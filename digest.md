@@ -3455,3 +3455,40 @@ Figma MCP server 使用指南，可作为设计工具接入 MCP/agent 工作流�
 
 ---
 *其余条目（Onyx、AIConsole、Airbyte）为前端层/工具链/数据管线类辅助参考，重要性相对靠后，已略。*
+
+
+## 2026-12-06 · 📡 今日 AI 播报
+
+# 📰 今日 AI/Agent 播报
+
+**1. 吴恩达出品 agent 项目 openworker 登顶 GitHub 趋势（+423 stars）**
+仓库暂无描述，但高热度与作者背景值得跟进其 agent 工作流设计。
+https://github.com/andrewyng/openworker
+
+**2. Karpathy 发布 autoresearch：agent 驱动 ML 研究闭环的极简范例**
+"AI agents 自动跑单卡 nanochat 训练研究"的完整实践，是 agent 自主科研的标杆案例。
+https://github.com/karpathy/autoresearch
+
+**3. 新论文：将任务轨迹转化为可复用文本经验**
+研究把任务轨迹沉淀为文本经验以提升后续任务表现，直接关系到 agent 的记忆与上下文积累机制。
+
+**4. Figma 官方发布 MCP server 使用指南**
+理解 MCP 如何接入设计工具的实操参考，对 MCP 生态落地有直接价值。
+
+**5. Statewright：用可视化状态机约束 LLM agent 行为**
+通过状态机提升 agent 可靠性与可控性，适合关注 agent 编排的读者。
+
+**6. 新论文：利用内部信号预测 VLA 模型失败**
+基于注意力权重、value 向量与隐状态等信号预测失败，对 agent 可靠性与自我监控有参考价值。
+
+**7. 新论文：Agentic Geometric Perception 展示 agent 工具调用与自适应规划范式**
+agent 动态组合工具、检查中间结果并调整策略，是理解 LLM agent 规划的好案例。
+
+**8. i-have-adhd：约束 coding agent 输出的 skill**
+防止答案被埋没，直接对应 context/output engineering 实践。
+
+**9. Superlog：面向 AI 应用的自动埋点可观测性工具**
+与 agent/LLM 调试和上下文排查相关。
+
+**10. 其他值得一看**
+- unsloth：本地运行与训练 LLM 的 UI，可作 RAG/agent 本地模型底座 → https://github.com/unslothai/unsloth
