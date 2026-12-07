@@ -3492,3 +3492,53 @@ agent 动态组合工具、检查中间结果并调整策略，是理解 LLM age
 
 **10. 其他值得一看**
 - unsloth：本地运行与训练 LLM 的 UI，可作 RAG/agent 本地模型底座 → https://github.com/unslothai/unsloth
+
+
+## 2026-12-07 · 📡 今日 AI 播报
+
+# 今日 AI Agent 播报
+
+**1. UnderPar：带成本上限的 LLM Agent 框架，多 agent 协作优化 Lean 4 证明**
+把"预算约束"直接做进 agent harness 设计，是 agent 编排与成本控制结合的实用案例。
+http://arxiv.org/abs/2612.07926v1
+
+**2. Statewright：用可视化状态机约束 AI agent 行为**
+以状态机提升 agent 可靠性，直接命中 agent/context engineering 主题。
+
+**3. RinDig / icm-architect：用文件夹结构作为 agent 架构**
+可把任意流程设计成 ICM workspace 或重构现有目录，直接示范 agent 架构与 context 组织的落地方式。
+https://github.com/RinDig/icm-architect
+
+**4. Rowboat：开源多 agent 系统 IDE**
+适合构建和调试 agent 编排。
+
+**5. karpathy / autoresearch：agent 驱动科研闭环的极简样例**
+让 AI agent 在单卡 nanochat 训练上自动跑研究，可复现。
+
+**6. AOPSI：世界动作模型的在线自改进**
+针对动作暴露偏差提出 on-policy 自改进，与 agent/机器人策略学习中的闭环偏差问题直接相关。
+http://arxiv.org/abs/2612.07980v1
+
+**7. Denoising Predictive Coding：端到端生成式世界模型**
+端到端学习随机世界模型表示，为基于世界模型的规划与策略学习提供思路。
+http://arxiv.org/abs/2612.07941v1
+
+**8. figma / mcp-server-guide：Figma 官方 MCP server 使用指南**
+做 MCP 集成时的权威参考。
+
+**9. 500-AI-Agents-Projects：跨行业 agent 用例精选集**
+附开源实现链接，快速找应用范式与参考项目。
+https://github.com/ashishpatel26/500-AI-Agents-Projects
+
+**10. unsloth：本地运行与训练 LLM/扩散模型的 UI**
+支持 GGUF、MLX 及多款新模型，自建 agent 后端模型的低成本推理/微调入口。
+
+**11. Superlog：自安装式可观测性并自动修 bug**
+与 agent 调试/上下文反馈闭环相关。
+
+**12. Onyx：开源聊天 UI**
+可作为接入 RAG/LLM agent 的前端基础层。
+
+**13. omlx：面向 Apple Silicon 的 LLM 推理服务**
+带连续批处理与 SSD 缓存，Mac 上部署 agent 推理服务可关注。
+https://github.com/jundot/omlx
