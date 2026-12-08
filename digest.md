@@ -3542,3 +3542,49 @@ https://github.com/ashishpatel26/500-AI-Agents-Projects
 **13. omlx：面向 Apple Silicon 的 LLM 推理服务**
 带连续批处理与 SSD 缓存，Mac 上部署 agent 推理服务可关注。
 https://github.com/jundot/omlx
+
+
+## 2026-12-08 · 📡 今日 AI 播报
+
+# 📰 今日 AI 工程播报
+
+**1. RAG text-to-SQL 基准存在高估陷阱**
+最新研究揭示：公共基准的 Execution Accuracy（EX）指标会高估 RAG text-to-SQL 性能，尤其在模型无法依赖熟悉表名/键值时。对 RAG 评测与 context 设计有直接警示。
+http://arxiv.org/abs/2612.11688v1
+
+**2. 生产级多平台 Agent 机器人平台 LangBot**
+含知识库编排与插件系统，RAG/agent 工程链路完整，适合参考落地架构。
+https://github.com/langbot-app/LangBot
+
+**3. 用状态机约束 Agent 行为，提升可靠性**
+Statewright 通过显式状态机约束 agent 行为，是提升 agent 可靠性的工程化思路，适合需要稳定 agent 编排的团队。
+
+**4. 红队自主黑客 Agent：Decepticon**
+面向安全攻防的自主 agent 实战案例，其自主规划与工具调用设计值得研究。
+https://github.com/BitterSecurity/Decepticon
+
+**5. 用"文件夹结构"做 Agent 上下文工程：icm-architect**
+将任意流程/问题设计成 ICM 工作区，对 agent 上下文组织有直接借鉴价值。
+
+**6. Agent + RAG + 知识图谱：MedNav 手术编码**
+用 LLM agent 在图谱上导航检索指南，实现证据落地的手术编码，是结构化知识结合 RAG 的典型案例。
+http://arxiv.org/abs/2612.11687v1
+
+**7. 多 Agent 系统开源 IDE：Rowboat**
+直接面向多 agent 系统的开发环境，对应 agent 编排主题。
+
+**8. Computer-Use Agent 的动作决策建模**
+提出可复用的动作偏好模型，用于测试时扩展与 actor 改进，对 agent 动作选择有参考价值。
+http://arxiv.org/abs/2612.11711v1
+
+**9. 约束 Coding Agent 输出：i-have-adhd**
+避免答案埋在长文里的 skill，典型的 agent 输出/上下文工程实践。
+
+**10. LLM 应用可观测性工具：Superlog**
+可自我安装并修 bug，对 agent 调试与调用链追踪有参考价值。
+
+**11. 开源 Chat UI：Onyx**
+常作为 RAG/LLM 应用前端层，可参考其与检索后端集成方式。
+
+---
+*排序逻辑：评测方法论警示 > 完整落地架构 > Agent 可靠性/安全/上下文工程 > 研究前沿 > 工具层*
