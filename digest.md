@@ -3588,3 +3588,56 @@ http://arxiv.org/abs/2612.11711v1
 
 ---
 *排序逻辑：评测方法论警示 > 完整落地架构 > Agent 可靠性/安全/上下文工程 > 研究前沿 > 工具层*
+
+
+## 2026-12-09 · 📡 今日 AI 播报
+
+# 📰 今日 AI Agent 播报
+
+**1. AmphionLive：开源全双工语音交互 Agent**
+开源全双工语音交互 agent，采用快速常驻语音前端＋异步后端 LLM agent 架构，开放数据/模型/运行时，适合研究低延迟实时 agent 架构。
+http://arxiv.org/abs/2612.13684v1
+
+**2. OSCP：用有序状态变化预测做 Agent 强化学习**
+以有序状态变化预测作为辅助任务，从有限环境交互中榨取更多监督信号，直接服务于基础模型 agent 的 RL 训练。
+http://arxiv.org/abs/2612.13675v1
+
+**3. Statewright：用状态机约束 Agent 行为路径**
+将可视化状态机引入 AI agent，把"不可靠的 LLM"变成可验证的流程——对做 agent 可靠性工程的人是最直接的一手参考。
+
+**4. OpenViking：自演进上下文数据库**
+统一 Agent Memory、知识 RAG 与 Skills，"context engineering"落到存储层的具体实现，值得关注其如何组织 Agent 上下文。
+
+**5. hindsight：会学习的 Agent 记忆**
+让 Agent 记忆"会学习"，直接对应 Agent memory 这一上下文工程核心问题，今日热度高。
+https://github.com/hindsightai/hindsight
+
+**6. Rowboat：开源多 agent 系统 IDE**
+把 agent 编排、调试做成开发环境——想看多 agent 工程化落地形态的值得一读。
+https://github.com/rowboatlabs/rowbench
+
+**7. Superlog：LLM 应用可观测性与自动修复**
+面向 LLM 应用的自动埋点可观测性 + bug 修复工具，对应 agent 的 trace/调试痛点，与"可观测上下文"直接相关。
+
+**8. 评测 LLM 说服/谈判对话的过程方法**
+以结果为依据评估 LLM 说服/谈判对话的过程指标，为 agent 战略对话的可信度与操控风险提供评测方法。
+http://arxiv.org/abs/2612.13673v1
+
+**9. LangBot：生产级多平台 Agent 机器人平台**
+含 Agent 与知识库编排、插件系统，可作为 RAG/Agent 落地参考。
+
+**10. github/copilot-cli：Copilot coding agent 进入终端**
+官方 CLI，是观察主流厂商 agent 产品形态的入口。
+https://github.com/github/copilot-cli
+
+**11. icm-architect：把文件夹结构当 Agent 架构**
+用文件夹结构设计流程与问题的 Agent skill，是 context/agent 结构设计的实用范式。
+
+**12. Onyx：开源 chat UI**
+通常是接 RAG / 自有模型的后端门面，做 RAG 产品前端或自托管聊天入口时可省一轮调研。
+
+**13. Nao Labs："Cursor for Data"**
+把 AI 编辑器范式搬到数据工作流，看 agent 在数据分析场景的交互设计可参考。
+
+---
+⚠️ 提示：第 6 条 Rowboat 原始链接为 `rowboatlabs/rowboat`，上方已按原文保留；请核对是否有误。
