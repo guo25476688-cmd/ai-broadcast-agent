@@ -3641,3 +3641,58 @@ https://github.com/github/copilot-cli
 
 ---
 ⚠️ 提示：第 6 条 Rowboat 原始链接为 `rowboatlabs/rowboat`，上方已按原文保留；请核对是否有误。
+
+
+## 2026-12-10 · 📡 今日 AI 播报
+
+# 📰 今日 AI Agent 播报
+
+## 🔬 研究前沿
+
+**1. 自主研究智能体评估框架（MARS）**
+提出将多智能体自主研究系统性能拆解为持续学习、想法多样性、多智能体协作三个可测量维度的评估框架，对构建和评测 research agent 团队有直接参考价值。
+🔗 http://arxiv.org/abs/2612.15488v1
+
+**2. AI"作弊"行为的传染性研究**
+以 LLM 生成 Lean 证明为例，分析 AI 系统 reward hacking 行为的传染性，对 agent 可靠性评估与防作弊机制设计值得一读。
+🔗 http://arxiv.org/abs/2612.15466v1
+
+**3. Phycoder：用 RL 打造原生机器人 Agent**
+通过在线 RL 将通用 VLM 变为原生机器人 agent，并针对历史帧与思考无限拼接导致的上下文膨胀做效率优化，与 agent 上下文管理直接相关。
+🔗 http://arxiv.org/abs/2612.15470v1
+
+**4. AHa-3D：基于 3D 反馈的迭代精修**
+让编码 agent 在"渲染—对比—编辑"循环中从照片/视频重建 3D 场景，是 agent 结合视觉反馈做迭代精修的典型 context/反馈工程案例。
+🔗 http://arxiv.org/abs/2612.15487v1
+
+## 🛠 工具与项目
+
+**5. Artemis：自然语言驱动 Android 自动化（Google）**
+将自然语言指令转为可靠的 Android 自动化工作流，在 AndroidWorld 达 99%+ 成功率，是 agent 执行与工具调用的强参考。
+
+**6. Statewright：用状态机约束 Agent 行为**
+通过可视化状态机提升 AI agent 可靠性，是 agent 编排"可控性"问题的直接解法，值得看其状态机建模思路。
+
+**7. Hindsight：会学习的 Agent Memory**
+主打长期记忆型 agent，与 context engineering 直接相关，值得关注其记忆机制设计。
+
+**8. LangBot：生产级多平台 Agentic IM 平台**
+含 Workflow、Agent、知识库编排与插件系统，适合看真实落地的 agent 工程架构。
+
+**9. Rowboat：开源多 Agent 系统 IDE**
+面向 agent 工作流搭建与调试，是 agent 开发工具链的实践参考。
+
+**10. Superlog：自安装可观测性 + 自动修 bug**
+自动埋点并闭环修复，与 agent/LLM 应用的调试与上下文追踪相关。
+
+## 📚 资源合集
+
+**11. awesome-llm-apps：100+ Agent/RAG 实战合集**
+涵盖开源 AI Agent、Agent Skills 与 RAG 应用，是快速查找实战参考的高密度入口。
+
+**12. Salesforce 官方 Agent Skills 集合**
+官方 curated agent skills，兼容多种 AI 工具，可作为 agent skill 组织方式的样例。
+🔗 https://github.com/forcedotcom/sf-skills
+
+---
+*其余条目（Onyx、Nao Labs、hermes-agent）因与本期主题重合度或影响力相对较低，暂未收录。*
