@@ -3696,3 +3696,37 @@ https://github.com/github/copilot-cli
 
 ---
 *其余条目（Onyx、Nao Labs、hermes-agent）因与本期主题重合度或影响力相对较低，暂未收录。*
+
+
+## 2026-12-11 · 📡 今日 AI 播报
+
+# 📰 今日 AI Agent 播报
+
+**1. Statewright：给 LLM Agent 加"确定性骨架"** — 把 Agent 控制流建模为可视化状态机，让行为可调试、可复现，适合想提升 Agent 可靠性的团队。
+
+**2. Rowboat：开源多 Agent 系统 IDE** — 直接面向"编排多 Agent + 工具"的开发场景，可作为构建 Agent 工作台或参考架构。
+
+**3. hindsight：会学习的 Agent 长期记忆** — 直击 LLM Agent 长期记忆与上下文管理痛点，是 context engineering 方向的直接参考。
+
+**4. MI-MMSearch：多图多模态 Agent 搜索基准** — 针对现有 deep research 系统多模态推理浅、基准多限单图的问题，评估多模态 Agent + 检索能力可直接参考。
+http://arxiv.org/abs/2612.17347v1
+
+**5. Mini-Frontier-Lab：Agent 自主科研基准** — 让 Agent 自主做 AI 研究并从头训练语言模型，把"递归自我改进"变成可测能力。
+http://arxiv.org/abs/2612.17333v1
+
+**6. LangBot：多平台聊天机器人框架** — 支持 Workflow、Agent、知识库编排与插件系统，集成 Dify、n8n、Langflow、Coze，可看 Agent 落地真实 IM 场景的工程化方式。
+
+**7. khazix-skills：开源 AI Skills 合集** — 含多模型协作、leader 等技能，兼容 Claude Code、Codex 等 40+ agents，可参考 Agent Skill 的组织与复用模式。
+https://github.com/KKKKhazix/khazix-skills
+
+**8. Superlog：自安装式可观测性 + 自动修 bug** — 与 Agent 运行时监控、上下文/工具调用追踪高度相关，值得看其自动埋点与修复闭环设计。
+
+**9. PraisonAI：可完全离线的 Python Agent 框架** — 面向强监管与私有化场景，值得看本地/私有 Agent 的架构取舍。
+https://github.com/MervinPraison/PraisonAI
+
+**10. PhysHow：程序性知识 grounding 到物理经验** — 指出物理流程缺乏像代码测试那样的可验证信号，对 Agent 知识 grounding 与可验证性研究有参考价值。
+http://arxiv.org/abs/2612.17324v1
+
+**11. Decepticon：红队自主 hacking Agent** — 自主 Agent 在安全攻防场景的具体样本。
+
+**12. Onyx：开源企业级聊天 UI** — 可接入 LLM/RAG 的对话前端，省去自建 chat 界面的重复工作。
