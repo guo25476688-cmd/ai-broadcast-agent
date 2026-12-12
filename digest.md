@@ -3730,3 +3730,39 @@ http://arxiv.org/abs/2612.17324v1
 **11. Decepticon：红队自主 hacking Agent** — 自主 Agent 在安全攻防场景的具体样本。
 
 **12. Onyx：开源企业级聊天 UI** — 可接入 LLM/RAG 的对话前端，省去自建 chat 界面的重复工作。
+
+
+## 2026-12-12 · 📡 今日 AI 播报
+
+# 📰 今日 Agent / 多模态 AI 播报
+
+**1. Mini-Frontier-Lab：把「AI 自动化 AI 研究」变成可测能力**  
+
+**2. MI-MMSearch：多模态 agent 搜索的多图视觉基准**  
+
+**3. Statewright：用可视化状态机约束 agent 行为**  
+
+**4. hindsight：给 agent 装上「会学习」的长期记忆层**  
+
+**5. LangBot：把 agent 接入多聊天平台的产品化范本**  
+
+**6. SoPhy：让视频扩散模型生成物理合理的运动**  
+通过自蒸馏从理解模型迁移物理知识，为 agent 的世界物理常识提供可能的来源。 http://arxiv.org/abs/2612.17344v1
+
+**7. Rowboat：开源多 agent 系统 IDE**  
+
+**8. datahub：定位「数据与 AI 栈的 Context Platform」**  
+与 context engineering / RAG 的数据上下文治理高度相关。 https://github.com/datahub-project/datahub
+
+**9. khazix-skills：40+ agent 的开源 Skills 合集**  
+
+**10. sf-skills：Salesforce 官方 agent skills 集合**  
+
+**11. PraisonAI：可完全离线运行的开源 Python agent 框架**  
+
+**12. PhysHow：把程序性知识接地到物理经验**  
+
+**13. Onyx：开源聊天 UI（YC W24）**  
+
+---
+*共 13 条，按「能力边界/评测 → 可控性与记忆 → 产品化落地 → 基础设施 → 物理与具身」重要性排序，已合并同类项。*
