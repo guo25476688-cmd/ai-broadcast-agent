@@ -3766,3 +3766,64 @@ http://arxiv.org/abs/2612.17324v1
 
 ---
 *共 13 条，按「能力边界/评测 → 可控性与记忆 → 产品化落地 → 基础设施 → 物理与具身」重要性排序，已合并同类项。*
+
+
+## 2026-12-13 · 📡 今日 AI 播报
+
+# 📰 今日 AI Agent 播报
+
+## 🔬 研究前沿
+
+**1. 基准测试：Agent 能否自动化 AI 研究并从头训练语言模型？**
+提出衡量 LLM agent 递归自我改进能力的基准，让 agent 端到端做 AI 研究并从头训练语言模型，直击 agent 能力边界。
+
+**2. MI-MMSearch：面向多图像的多模态 Agentic 检索基准**
+指出现有多模态深度研究系统推理浅、基准多为单图，与 agentic search / RAG 评测高度相关。
+
+**3. PhysHow：将程序性知识接地到物理经验**
+类比 coding agent 靠测试可验证、而物理步骤缺校验，对 agent 知识接地与可验证性有启发。
+
+**4. 基于点轨迹的 Agentic 视频运动编辑**
+改"发生什么"而非外观，是 agent 在视频编辑中的具体应用案例。
+http://arxiv.org/abs/2612.17336v1
+
+## 🛠️ 开源项目（按热度）
+
+**5. Hindsight：面向 agent 的可学习记忆层**（今日 +1198 ⭐）
+给 LLM agent 做长期记忆/上下文管理最直接的参考实现。
+
+**6. LangBot：多渠道 Agent 编排框架**（今日 +813 ⭐）
+把 Agent、工作流、知识库（RAG）编排进 Discord/Slack/微信/飞书等平台，适合看真实落地形态。
+
+**7. Hermes-Agent：NousResearch 的"随你成长"agent 项目**（今日 +579 ⭐）
+值得跟踪的新 agent 框架。
+https://github.com/NousResearch/hermes-agent
+
+**8. awesome-llm-apps：100+ Agent/RAG 应用合集**
+快速对照 agent/RAG 实现模式的索引。
+
+**9. PraisonAI：可完全离线运行的 Python agent 框架**
+面向受监管团队，关注私有化部署与 agent 编排时可看。
+
+**10. user-scanner：原生支持 MCP 的 OSINT 扫描工具**
+可作为 MCP 集成到 agent 工具链的实例。
+
+## 💡 工程实践（Hacker News）
+
+**11. Statewright：用可视化状态机约束 agent 行为**
+针对 agent 失控/不可预测问题的工程化思路。
+
+**12. Rowboat：面向多 agent 系统的开源 IDE**
+可直接观察 agent 编排与调试工作流。
+
+**13. Onyx：可接入自有 LLM/RAG 后端的开源聊天 UI**
+适合快速搭建 agent 对话前端。
+
+**14. Superlog：自安装式可观测性并自动修 bug**
+与 agent/LLM 应用的可观测性（反馈闭环）相关。
+
+**15. AIConsole：开源桌面 AI 编辑器**
+可自定义工作流，轻量本地 agent 工作流实践参考。
+
+---
+*共 15 条 · 已去重并按重要性排序*
