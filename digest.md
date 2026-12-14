@@ -3827,3 +3827,67 @@ https://github.com/NousResearch/hermes-agent
 
 ---
 *共 15 条 · 已去重并按重要性排序*
+
+
+## 2026-12-14 · 📡 今日 AI 播报
+
+# 今日播报 · Agent 与开源工具动态
+
+## 重点
+
+**1. A$τ$A：多智能体经济场景长程交互基准**
+补齐现有只测单用户隔离任务的评估盲区，对 agent 评测与多 agent 协议设计有参考价值。
+http://arxiv.org/abs/2612.19026v1
+
+**2. Hermes Agent 热度领跑（+676 stars）**
+NousResearch 的“随你成长”AI agent，值得观察其架构与记忆/上下文设计。
+
+**3. PLAMI：长程操作机器人 agent 混合架构**
+VLA 执行 + 通用 agent 推理，解决失败恢复与推理开销矛盾，关注 agent 成本-能力权衡可直接参照。
+http://arxiv.org/abs/2612.19034v1
+
+**4. Beyond Compliance：多智能体规范内化**
+考察多 agent 被撤销惩罚后是否仍遵守规范，触及 agent 对齐中“规则内化”这一少被讨论的维度。
+http://arxiv.org/abs/2612.19031v1
+
+**5. Statewright：用可视化状态机约束 agent 行为**
+让 agent 更可靠、可调试，适合关注 agent 可控性。
+
+**6. Rowboat：开源多 agent 系统 IDE**
+多 agent 编排/开发的集成环境，值得看其架构与使用方式。
+
+**7. PraisonAI：可离线/私有化运行的 Python agent 框架（+312 stars）**
+RAG + agent 本地部署的参考实现。
+
+**8. free-claude-code：多 harness + 多模型终端与浏览器会话方案（+500 stars）**
+反映 agent 外壳层的快速增殖。
+
+## 值得关注
+
+**9. PolyCoSci：LLM agent 循环调度 + 分子动力学模拟**
+agent 驱动科学发现的典型工程范式。
+http://arxiv.org/abs/2612.19022v1
+
+**10. SCHetch：从图像重建可验证 PCB 原理图的 VLM 基准**
+代表“复杂视觉工件 → 可验证工程输出”一类 agent 任务的评测思路。
+http://arxiv.org/abs/2612.19037v1
+
+**11. openai/skills：Codex 的 Skills 目录**
+体现“给 agent 装可复用能力/工具包”的 context engineering 思路。
+https://github.com/openai/skills
+
+**12. google-research/harness2（+304 stars）**
+agent harness/评测框架的对照参考（无描述，需自行确认）。
+https://github.com/google-research/harness2
+
+**13. Superlog：面向开发的自安装可观测性工具**
+主打自动修复 bug，对调试 LLM/agent 运行链路和故障定位有参考价值。
+
+**14. AIConsole：开源桌面 AI 编辑器**
+可将 AI 工作流/agent 步骤自定义并嵌入日常操作。
+
+**15. Onyx：开源聊天 UI**
+常作为类 ChatGPT 前端接入 RAG/内部知识检索场景。
+
+---
+*说明：以上按重要性排序，arxiv 与 GitHub/HN 条目已做主题去重（agent 评测、可控性、框架/IDE、外围工具各归一类）。*
