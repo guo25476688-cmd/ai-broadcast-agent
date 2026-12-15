@@ -3891,3 +3891,45 @@ https://github.com/google-research/harness2
 
 ---
 *说明：以上按重要性排序，arxiv 与 GitHub/HN 条目已做主题去重（agent 评测、可控性、框架/IDE、外围工具各归一类）。*
+
+
+## 2026-12-15 · 📡 今日 AI 播报
+
+# 今日播报 · Agent 主题精选
+
+**1. Statewright：用状态机约束 AI agent 行为** — HN 126 分热度，直击 agent 不可靠/不可预测的核心痛点，agent 可靠性工程值得一看。
+
+**2. Decepticon：红队自主 hacking agent** — GitHub 今日 +1,689 stars，agent 在安全攻防场景落地的典型案例，热度最高。
+
+**3. hermes-agent：会"成长"的自主 agent** — NousResearch 出品，今日 +671 stars，关注其 agent 记忆/能力演进设计。
+
+**4. Onyx：开源 chat UI** — HN 当日最高热度（254 分），可直接作为 RAG/agent 应用的现成前端。
+
+**5. markitdown：文档转 Markdown 工具** — 微软出品，今日 +299 stars，RAG 数据摄取与 context 准备的实用组件。
+
+**6. harness2：Google Research agent harness 实验代码** — 今日 +246 stars，研究 agent 脚手架与评测的官方参考实现。
+
+**7. 多轮失败中的元认知解剖（arXiv）** — 系统剖析多轮交互丢上下文、自相矛盾等问题，归因于校准与自我评估缺陷，对多轮 agent 的上下文工程有诊断价值。
+http://arxiv.org/abs/2612.22939v1
+
+**8. AtomHarness：原子级 agent 控制机械臂** — 场景感知工具 + 动作原语 + 冻结 VLA 拼装成 LLM agent，展示分层 agent 相对端到端策略的鲁棒性。
+http://arxiv.org/abs/2612.22959v1
+
+**9. DreamPrint：world model 训练溯源** — 验证已部署 agent 是否源自在特定 world model 训练，agent 可信度与来源审计的新问题。
+http://arxiv.org/abs/2612.22953v1
+
+**10. Rowboat：开源多 agent 系统 IDE** — YC 项目，把 agent 编排从代码提升到可视化工程，适合工作流原型。
+
+**11. PraisonAI：Python 多 agent 团队框架** — 支持多渠道调度、预算上限与离线运行，agent 编排落地参考。
+
+**12. BigRabbit：本地 MoE 并发推理引擎** — 面向消费级 GPU 上并行 agent 的动态批量与专家缓存，agent 部署/服务层基础设施参考。
+http://arxiv.org/abs/2612.22935v1
+
+**13. Just-in-Time Worlds：按需生长的 agentic world model** — 不预生成、随用户前进扩展并保持显式世界状态，video model 与 agent 结合路线。
+http://arxiv.org/abs/2612.22951v1
+
+**14. AIConsole：开源桌面 AI 编辑器** — 可自定义 agent 工作流，适合本地化、隐私敏感场景。
+
+**15. Superlog (YC P26)：自动修复 bug 的可观测性工具** — 若"自动修复"成立，对 agent 驱动运维/调试有参考价值。
+
+**16. free-claude-code：多 harness 免费用额度工具** — 涉及多 harness/多模型场景，关注其架构与合规边界。
