@@ -3933,3 +3933,65 @@ http://arxiv.org/abs/2612.22951v1
 **15. Superlog (YC P26)：自动修复 bug 的可观测性工具** — 若"自动修复"成立，对 agent 驱动运维/调试有参考价值。
 
 **16. free-claude-code：多 harness 免费用额度工具** — 涉及多 harness/多模型场景，关注其架构与合规边界。
+
+
+## 2026-12-16 · 📡 今日 AI 播报
+
+# 今日 AI 播报
+
+**1. 红队自主黑客 Agent 爆火：Decepticon 单日暴涨 2,615 stars**
+BitterSecurity 开源面向渗透测试的自主攻击 agent，引发对 agent 自主执行能力与滥用边界的关注。
+
+**2. 用状态机约束 Agent 可靠性：Statewright（HN 126pts）**
+把 LLM agent 的行为流从 prompt 层拉到显式状态建模，用可视状态机提升可靠性。
+
+**3. 开源多 Agent 系统 IDE：Rowboat（YC S24，66pts）**
+面向多 agent 协作的工程化编排与调试 IDE，展示上下文流转的工程实践。
+
+**4. Anthropic 官方开源知识工作插件集**
+Claude Cowork 插件集，是插件/工具集成与上下文组织的一手范例。
+
+**5. AiSOC：Agent + MCP + 安全的完整参考实现**
+开源 AI SOC，含 LLM-agent 告警分诊、MITRE ATT&CK 调查、可回放决策账本，并自带 MCP server。
+
+**6. 跨工具 Agent 资产复用库：wshobson/agents**
+Markdown 一次编写，生成器适配 Claude Code、Codex CLI、Cursor、Copilot 等多工具，带校验与 evals。
+
+**7. RoboRSIBench：具身 Agent 递归自改进基准**
+评测 agent 自改代码/技能/记忆；指出重复任务成功率上升可能只是轨迹记忆——自我进化评测需警惕。
+http://arxiv.org/abs/2612.25122v1
+
+**8. 开源聊天 UI：Onyx（YC W24，HN 254pts）**
+可接入自建模型/RAG 与知识库，作为 agent 前端层的开源方案。
+
+**9. SafeUMM：统一多模态模型安全对齐**
+用学习式 refinement 与效用感知奖励同时提升理解与生成安全性，可借鉴于多模态 agent 安全护栏。
+http://arxiv.org/abs/2612.25141v1
+
+**10. 音频语言模型的短板：单音强、和声弱**
+瓶颈在音频 token 缺乏对数频率的平移对称结构，对多模态表征与 token 设计有启示。
+http://arxiv.org/abs/2612.25128v1
+
+**11. ReSight：把指代视频分割建模为 Agentic Tracking**
+强调跨帧身份保持与错误关联的长期传播，对 agent 式感知与长时跟踪有参考价值。
+http://arxiv.org/abs/2612.25148v1
+
+**12. Superlog：自安装可观测性 + 自动修 Bug（HN 74pts）**
+自动插桩工具，声称可自动修复 bug，为 LLM/agent 运行时提供 tracing 与反馈闭环。
+
+**13. 生产级 Agentic RAG 课程仓库**
+系统讲解 RAG 与 agent 结合时的工程化要点，适合作为架构参考。
+
+**14. AIConsole：可定制工作流的开源桌面 AI 编辑器（HN 61pts）**
+把 agent/工具调用做成桌面端可组合动作。
+
+**15. vLLM 昇腾硬件插件：vllm-ascend**
+自托管 LLM 推理、支撑 agent 后端的硬件扩展选项。
+https://github.com/vllm-project/vllm-ascend
+
+**16. 立场文：The Case for Machine Cognition**
+跨学科主张用认知框架描述并诊断 AI 的能力与反常失败，可作 agent 能力评估的理论背景。
+http://arxiv.org/abs/2612.25135v1
+
+---
+*注：条目按热度/影响力与场景相关性排序，已对同类主题（agent 可靠性、安全、基础设施）做归并。*
