@@ -3995,3 +3995,61 @@ http://arxiv.org/abs/2612.25135v1
 
 ---
 *注：条目按热度/影响力与场景相关性排序，已对同类主题（agent 可靠性、安全、基础设施）做归并。*
+
+
+## 2026-12-17 · 📡 今日 AI 播报
+
+# 今日 AI Agent 播报
+
+## 🔬 前沿研究
+
+**1. AI 硬件设计闭环：首个 PCB 单元测试 harness**
+为设计电路板的 AI agent 提供可执行 datasheet 级单元测试，让 agent 自我修改拥有闭环反馈——agent 与上下文工程的重要进展。
+🔗 http://arxiv.org/abs/2612.27211v1
+
+**2. 递归自我改进的可信度评测**
+测量 frontier AI 参与递归自我改进时是否值得信任，直击 agent 自主研发的安全与评测核心问题。
+🔗 http://arxiv.org/abs/2612.27214v1
+
+**3. 权重空间采样语言模型**
+提出在权重空间而非 token 空间采样，为 LLM 生成多样性及 agent 探索机制提供新思路。
+🔗 http://arxiv.org/abs/2612.27227v1
+
+**4. MOSAIC：Late-Bound 机器人操作基准**
+机器人先积累经验、任务指令后给定，考察长时上下文与记忆利用，与 agent 上下文组织直接相关。
+🔗 http://arxiv.org/abs/2612.27226v1
+
+## 🛠️ 工具与项目
+
+**5. AiSOC：开源 AI 安全运营中心（agent + MCP + 可观测性完整参考）**
+含 LLM-agent 告警分诊、MITRE ATT&CK 调查与可回放决策账本，并自带 MCP server，是 agent+MCP 结合的完整实现。
+
+**6. anthropics/knowledge-work-plugins：官方 Claude 插件范式**
+Anthropic 官方开源知识工作者插件集合，提供官方视角的工具编排范式，可对照自建 agent 工具链。
+
+**7. wshobson/agents：跨工具 agents/skills 合集**
+Markdown 一次编写、生成器适配 Claude Code / Codex CLI / Cursor 等多工具，带校验与 eval，可拆解其指令复用模式。
+
+**8. Statewright：用状态机约束 agent 行为路径**
+可视化状态机让 agent 更可靠可调试，是 agent 可控性的工程化方案。
+
+**9. Rowboat：多 agent 协作开源 IDE**
+可编排、调试多 agent 协作，指向 agent 编排与开发工具链方向。
+
+**10. Decepticon：自主红队 hacking agent**
+展示 LLM agent 在长程、工具驱动、对抗性任务上的编排方式，今日热度极高。
+
+## 📚 学习与参考
+
+**11. Production Agentic RAG Course**
+覆盖把 RAG 从 demo 推到可上线系统的工程环节，适合作为 context engineering 与 agentic retrieval 学习路径。
+
+**12. n8n-workflows 模式库**
+大量现成工作流，便于快速拼装带 LLM 节点的自动化流水线。
+🔗 https://github.com/Zie619/n8n-workflows
+
+## 🔍 值得一看（轻量）
+
+
+---
+**今日主线**：agent 的可信与可控（闭环反馈、状态机约束、决策账本）与工具化落地（MCP、跨工具指令复用、官方插件范式）并进。
