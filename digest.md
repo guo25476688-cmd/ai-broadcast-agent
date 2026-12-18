@@ -4053,3 +4053,46 @@ Markdown 一次编写、生成器适配 Claude Code / Codex CLI / Cursor 等多�
 
 ---
 **今日主线**：agent 的可信与可控（闭环反馈、状态机约束、决策账本）与工具化落地（MCP、跨工具指令复用、官方插件范式）并进。
+
+
+## 2026-12-18 · 📡 今日 AI 播报
+
+# 今日 AI 播报
+
+**1. 自主红队 Agent 登上 GitHub 趋势榜首**
+BitterSecurity 的 Decepticon 单日新增 1,419 stars，展示了 agent 在安全攻防中长链路工具调用与自主决策的实现，是观察 agent 自主性边界的极端案例。
+
+**2. 生产级 Agentic RAG 实战课程仓库走红**
+jamwithai/production-agentic-rag-course（+374 stars）覆盖从检索到 agent 编排的工程化路径，是 context engineering + RAG 落地的直接参考。
+
+**3. 文本 Embedding 事后降维：直击 RAG 规模化成本**
+arXiv 新论文研究文本 embedding 的存储与效率瓶颈及事后降维方案，直接关系到 RAG/检索系统在大规模场景下的成本控制。
+http://arxiv.org/abs/2612.29450v1
+
+**4. 视频编辑 Agent 迎来端到端评测基准**
+FrontierCutBench 覆盖多模态理解、剪辑规划与工具调用，适合评估 agent 在真实专业任务上的全闭环能力。
+http://arxiv.org/abs/2612.29424v1
+
+**5. Statewright：用可视化状态机约束 Agent 行为**
+为"agent 可靠性"提供了明确的结构化控制层，是 agent 可控性方向值得关注的工程实践。
+
+**6. Gemini 官方 Agent Skills 集合开源**
+google-gemini/gemini-skills（+265 stars）是官方出品的 agent 能力封装实践，可对照 MCP/工具调用设计。
+https://github.com/google-gemini/gemini-skills
+
+**7. Anthropic 开源知识工作插件库**
+anthropics/knowledge-work-plugins（+78 stars）展示官方如何组织工具/插件即 agent 能力的接入方式。
+
+**8. 开源 AI 记忆系统 MemPalace 宣称基准最优**
+直接对应 LLM agent 的长期记忆与上下文管理问题。
+https://github.com/MemPalace/mempalace
+
+**9. 多 Agent 系统开源 IDE：Rowboat**
+多 agent 编排/调试工具链仍稀缺，Rowboat 填补了这一空白。
+
+**10. 其他值得一瞥**
+- **Joint Discrete Diffusion**：联合离散扩散建模改善低步数生成质量，对高效 LLM 并行采样有参考价值。http://arxiv.org/abs/2612.29437v1
+- **JEPA 表示稀疏化分析**：指出性能退化源于优化成本而非稀疏编码极限，对表示学习与 context 压缩有方法论价值。http://arxiv.org/abs/2612.29447v1
+
+---
+**今日主线**：Agent 自主性（红队、视频编辑、数据工程）与可靠性基建（状态机约束、记忆系统、插件生态）两端同时升温，RAG 工程化与成本优化仍是落地焦点。
