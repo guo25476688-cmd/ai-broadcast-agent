@@ -4096,3 +4096,56 @@ https://github.com/MemPalace/mempalace
 
 ---
 **今日主线**：Agent 自主性（红队、视频编辑、数据工程）与可靠性基建（状态机约束、记忆系统、插件生态）两端同时升温，RAG 工程化与成本优化仍是落地焦点。
+
+
+## 2026-12-19 · 📡 今日 AI 播报
+
+# 今日播报
+
+**1. HexStrike-AI：让 agent 自主调用 150+ 安全工具的 MCP server**（+654 stars）
+MCP 桥接 LLM 与真实工具链的高热度实战案例，支持 Claude/GPT/Copilot 等 agent 自主执行渗透测试。
+https://github.com/0x4m4/hexstrike-ai
+
+**2. Litellm：统一 100+ LLM API 的 Gateway**
+Rust 核心 + Python SDK，提供成本追踪、护栏、负载均衡，是 agent/RAG 多模型路由与治理的常用基础设施。
+
+**3. Statewright：用可视化状态机约束 agent 行为**
+开源工具，把 agent 可靠性问题拉到可控状态机层面，而非靠提示词兜底。
+
+**4. FrontierCutBench：端到端 AI 视频剪辑 agent 基准**
+覆盖多模态素材理解、剪辑规划、工具调用到成片渲染，评估 agent 闭环能力。
+
+**5. Anthropic 官方 Claude Code 插件目录**
+agent 插件/工具生态组织方式的权威参考。
+
+**6. Gemini Skills：官方 agent skills 集合**
+展示 agent 能力如何以可复用 skill 形式做 context/工具封装，可作集成范本。
+
+**7. Rowboat：多智能体系统开源 IDE**
+把多 agent 编排从配置文件提升到可调试的 IDE 体验。
+
+**8. Joint Discrete Diffusion（JoDD）：建模离散扩散中 token 联合分布**
+改善少步数并行生成质量，对 LLM 采样有参考价值。
+
+**9. 文本 Embedding 事后降维**
+缓解检索/RAG 场景下高维向量的存储与效率瓶颈。
+
+**10. Tokens Where it Matters：惊讶度驱动的自适应 3D 点云 tokenization**
+按内容复杂度分配 token，对 token 化与上下文预算思路有启发。
+http://arxiv.org/abs/2612.29421v1
+
+**11. JEPA 中的自稀疏表示**
+分析极端稀疏下性能退化主要源于优化成本而非稀疏编码上限，关系表示压缩设计。
+
+**12. Onyx：开源自托管聊天 UI**
+自托管 LLM 应用的常用前端基线，便于接入自有 RAG 与上下文层。
+
+**13. Nao Labs "Cursor for Data"：数据工作流 AI 编辑器**
+展示 agent 类工具向数据管线场景的落地路径。
+
+**14. AIConsole：可自定义工作流的开源桌面 AI 编辑器**
+体现本地化、可配置的 agent 工作流形态。
+
+**15. Vibe-Trading：HKUDS 个人交易 agent**
+垂直领域 agent 设计与落地的小型参考实现。
+https://github.com/HKUDS/Vibe-Trading
