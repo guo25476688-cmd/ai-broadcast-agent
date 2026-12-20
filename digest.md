@@ -4149,3 +4149,61 @@ http://arxiv.org/abs/2612.29421v1
 **15. Vibe-Trading：HKUDS 个人交易 agent**
 垂直领域 agent 设计与落地的小型参考实现。
 https://github.com/HKUDS/Vibe-Trading
+
+
+## 2026-12-20 · 📡 今日 AI 播报
+
+# 今日 AI 播报
+
+## 🔬 研究前沿
+
+**FrontierCutBench：首个端到端 AI 视频编辑 Agent 基准**
+首个覆盖"多模态素材理解 → 剪辑规划 → 调用代码/编辑工具 → 渲染成片"完整闭环的评测基准，填补现有基准仅覆盖视觉子任务或纯文本代理的空白，直接检验 LLM agent 的长链路工具调用+多模态理解能力。
+
+**JoDD：联合离散扩散解决低步数生成质量崩塌**
+对步内 token 联合分布建模而非独立采样，改善离散扩散在低步数下的生成质量，与并行解码/低延迟生成路线相关。
+
+**文本 Embedding 事后降维：直击 RAG 向量库成本痛点**
+针对高维 text embedding 的存储与效率问题提出事后降维方法，直接关联 RAG 向量库存储/检索成本。
+
+**Rectified LpJEPA 稀疏表示分析**
+指出极限稀疏度下性能下降多源于优化代价而非稀疏码上限，对 embedding 稀疏化压缩有参考价值。
+
+**WalshDeg2：建模视觉 Token 的 Bit 依赖**
+用 Walsh 幅度联合建模视觉 token 的 bit 依赖，修复独立边缘相乘低估常见 token 概率的问题，属多模态 token 表示质量的基础工作。
+http://arxiv.org/abs/2612.29435v1
+
+## 🛠️ Agent 工程化与工具
+
+**Statewright：用状态机约束 LLM Agent 执行流程**
+可视化状态机提升 agent 可靠性、减少失控行为，直击 agent 可控性痛点。
+
+**hexstrike-ai：MCP Server 驱动 150+ 安全工具**
+让 Claude/GPT/Copilot 等 agent 自主调用安全工具完成渗透测试，是 MCP 连接 LLM 与真实工具的典型实战样本。
+
+**agentic-awesome-skills：3800+ 可复用 Agent Skills 合集**
+含本地目录发现、agent 自选与计划预览，提供 CLI/MCP/插件接入，适合参考 skill 的组织与分发方式。
+
+**gemini-skills：Google 官方 Agent Skills**
+官方发布的 Gemini API/SDK 与 model/agent 交互 skills，反映厂商侧对 agent skill 形态的布局。
+
+**Rowboat：开源多 Agent 系统 IDE**
+提供多 agent 应用编排与开发工作台，适合关注 agent 工程化的读者。
+
+**AIConsole：开源桌面 AI 编辑器**
+支持自定义工作流，体现 agent 工具在本地桌面场景的落地形态。
+
+## 📚 应用与数据层
+
+**awesome-llm-apps：100+ 开源 Agent / RAG 应用集合**
+快速查找 RAG 与 agent 实现样板的资源库。
+
+**OpenBB：面向分析师与 AI Agent 的开放数据平台**
+为 agent 提供结构化金融数据源，可作 RAG/工具调用的数据层。
+https://github.com/openbq-org/OpenBB
+
+**Onyx：开源 Chat UI**
+可对接自家 LLM/RAG 后端，是构建内部 AI 助手的现成前端基座。
+
+**Superlog：可自安装并自动修 Bug 的可观测性工具**
+与 agent/LLM 生产环境调试相关，值得关注其自动化运维思路。
