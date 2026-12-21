@@ -4207,3 +4207,52 @@ https://github.com/openbq-org/OpenBB
 
 **Superlog：可自安装并自动修 Bug 的可观测性工具**
 与 agent/LLM 生产环境调试相关，值得关注其自动化运维思路。
+
+
+## 2026-12-21 · 📡 今日 AI 播报
+
+# 今日 AI Agent 播报
+
+**1. Google Research 开源 agent harness 框架 `harness2`**（GitHub Trending +352★）
+直指 agent 执行与评测框架，关注其 context 管理与工具调用设计。
+
+**2. SOLO：用离线轨迹做 on-policy RL 训练 LLM agent**（arXiv）
+绕开在线环境模拟瓶颈，直接命中 agent 训练的关键成本点。
+http://arxiv.org/abs/2612.31328v1
+
+**3. HKUDS/Vibe-Trading：个人交易 agent**（GitHub Trending +659★）
+带真实数据源与决策循环的 agent 应用参考。
+
+**4. AuroRUA：开源 robot-use agent 训练配方**（arXiv）
+harness + 反思式微调，补上"开源 robot-use agent 怎么训"的空位。
+http://arxiv.org/abs/2612.31345v1
+
+**5. Statewright：可视化状态机框架**（HN）
+让 AI agent 行为可预测、可调试，直面 agent 可靠性痛点。
+
+**6. 大规模 agent skill 库 `agentic-awesome-skills`**（GitHub Trending）
+3,823+ 可复用 skills，支持 Claude Code / Codex / Cursor / Gemini CLI，含 CLI、MCP、插件与本地发现机制。
+
+**7. CaRP：文档解析的置信度与可靠性**（arXiv）
+揭示高整体准确率下的局部错误，且置信度校准不足以定位错误——对 RAG/文档摄取链路可靠性判断有直接价值。
+http://arxiv.org/abs/2612.31361v1
+
+**8. Rowboat：开源多 agent 系统 IDE**（HN）
+支持编排与调试多 agent 协作，面向 agent 开发工具链。
+
+**9. Claude-Red：用 SKILL.md 注入渗透测试方法论**（GitHub Trending）
+"skill 即 context engineering"的极端案例，可借鉴提示组织方式与安全边界问题。
+
+**10. livekit/agents：实时语音 AI agent 框架**（GitHub Trending）
+生产级开源 voice agent 选择，可与 context/工具编排对照。
+https://github.com/livekit/agents
+
+**11. reverse-api-engineer：把任意网站逆向成强类型 API client**（GitHub Trending）
+agent 自主浏览网页并生成结构化工具代码的实用示例。
+https://github.com/kalil0321/reverse-api-engineer
+
+**12. Superlog：自安装 + 自动修 bug 的可观测性工具**（HN）
+与 agent 运行时监控、自动修复方向相关。
+
+**13. Onyx：开源 chat UI**（HN）
+可作为 RAG/LLM 应用的现成对话式知识库前端。
