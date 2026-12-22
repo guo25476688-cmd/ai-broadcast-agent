@@ -4256,3 +4256,42 @@ https://github.com/kalil0321/reverse-api-engineer
 
 **13. Onyx：开源 chat UI**（HN）
 可作为 RAG/LLM 应用的现成对话式知识库前端。
+
+
+## 2026-12-22 · 📡 今日 AI 播报
+
+# 今日 AI Agent 播报
+
+## 重点推荐
+
+
+**2. [RepeatMem: Scope-Aware Retrieval for Scope-Complete Queries in Long-Horizon Agent Memory](http://arxiv.org/abs/2612.34253v1)** — 针对长时程 agent 记忆的 scope-complete 查询，用作用域感知检索绕开全量扫描与候选遗漏的覆盖-成本权衡，是 agent memory / RAG 检索策略的直接改进。
+
+**3. [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)** — 3,899+ 个可复用 AI agent skill 目录，含本地 catalog 发现、agent 自主选择与 plan 预览，并提供 CLI、MCP 与插件接入；agent skill 生态与 MCP 集成的直接参考。
+
+**4. [More Evidence to Build Than to Answer: The Sufficiency-Necessity Gap in Task Synthesis for Multimodal Search Agent Post-Training](http://arxiv.org/abs/2612.34262v1)** — 揭示多模态 deep search agent 合成任务中"证据构建充分但解题必要"的偏差，对 agent 后训练的任务合成与 context engineering 有直接影响。
+
+
+## 值得关注
+
+
+**7. [NVIDIA/garak](https://github.com/NVIDIA/garak)** — LLM 漏洞扫描器，对模型做越狱/注入等安全探测；agent 与 RAG 系统上线前的红队评测值得一看。
+
+**8. [VS-Code Bench: Evaluating Coding Agents as General-Purpose Visual Problem Solvers](http://arxiv.org/abs/2612.34255v1)** — 把 coding agent 当作通用视觉问题求解器来评测，提供 agent 能力边界与评测设计的新基准视角。
+
+
+**10. [OGen: Ontology-Grounded Generative UI in Enterprise Design Systems via Knowledge Graphs](http://arxiv.org/abs/2612.34248v1)** — 用知识图谱约束 LLM 生成 UI 以贴合企业设计系统，是知识图谱 + LLM 约束生成在 agent/应用侧的落地案例。
+
+## 工具与实验
+
+**11. [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer)** — 把任意网站逆向成带类型的 API client，可直接在 Claude Code、Codex、Cursor、OpenCode 中调用；把网页转结构化工具的 agent 工作流样本。
+
+
+**13. [google-research/harness2](https://github.com/google-research/harness2)** — Google Research 新开源仓库（今日 +941 star），无描述；结合命名推测与 agent harness/评测框架相关，值得跟进确认。
+
+**14. [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)** — "个人交易 agent"，LLM agent 在金融决策场景的完整实现；同一模式可迁移到其他领域 agent 设计。
+
+
+---
+
+**一句话趋势**：今日热点集中在 agent 可靠性与可控性——从状态机约束、skill 目录与 MCP 生态，到安全红队与记忆检索改进；"把 agent 从 prompt 祈祷变成可建模、可评测、可控制"是贯穿主线。
