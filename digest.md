@@ -4295,3 +4295,56 @@ https://github.com/kalil0321/reverse-api-engineer
 ---
 
 **一句话趋势**：今日热点集中在 agent 可靠性与可控性——从状态机约束、skill 目录与 MCP 生态，到安全红队与记忆检索改进；"把 agent 从 prompt 祈祷变成可建模、可评测、可控制"是贯穿主线。
+
+
+## 2026-12-23 · 📡 今日 AI 播报
+
+# 今日播报 · Agent 生态精选
+
+**1. NVIDIA 开源 computer-use agent 基础设施 NOCA**
+NVIDIA 推出可在隔离机器上驱动桌面、浏览器和终端的 computer-use agent 与 CLI，代表大厂对「agent 操作计算机」主线的设施级投入。
+🔗 https://github.com/NVIDIA/NOCA
+
+**2. Google 官方发布 Agent Skills 集合**
+Google 官方出品的 skills 规范与写法，覆盖其产品与技术栈，适合作为 agent 扩展的最佳实践对齐基准。
+
+**3. 3913+ 可复用 Agent Skills 汇编（含 MCP/CLI 三形态）**
+覆盖 Claude Code、Codex、Cursor、Gemini CLI，提供本地 catalog 发现、agent 自主选择与 plan 预览，是 skills 生态与 MCP 集成的实用参考。
+
+**4. Statewright：用可视化状态机约束 AI agent 可靠性**
+把 agent 行为建模为可视化状态机以约束 LLM 非确定性，对做 agent 可靠性/编排的人有直接参考价值。
+
+**5. NVIDIA garak：LLM/agent 安全红队扫描器**
+用于探测提示注入、越狱等 agent/RAG 系统风险，是 agent 上线前红队测试的直接工具。
+🔗 https://github.com/NVIDIA/garak
+
+**6. FARM：LLM 编码 agent 做编译器 wrong-code 检测，CPU 协同分配降 token 成本**
+发现 CPU 协同分配可大幅降 token 成本同时提升 3.6 倍候选吞吐，对 agent 规模化推理成本控制很值得看。
+🔗 http://arxiv.org/abs/2612.37731v1
+
+**7. Rowboat：面向多 agent 系统的开源 IDE**
+可看多 agent 上下文与工具/流程的组织方式。
+
+**8. FuseSpec：统一起草与验证的自推测解码框架**
+让目标模型自身承担下一轮 draft，缓解轻量 drafter 容量瓶颈，对推理加速与 draft 质量权衡有参考价值。
+🔗 http://arxiv.org/abs/2612.37709v1
+
+**9. 研究：Holm 校正是否成了新的 "Delve"？**
+分析 LLM 对 ICLR 投稿研究设计（问题/方法/评估选择）的统计影响，为 LLM 参与科研的渗透程度提供可量化证据。
+🔗 http://arxiv.org/abs/2612.37726v1
+
+**10. Onyx：开源聊天 UI（RAG/知识库问答前端）**
+常被用作 RAG/知识库问答前端，适合当作可自托管的对话入口来评估。
+
+**11. AIConsole：桌面端 AI 编辑器，可自定义 agent 工作流**
+值得看其工具编排与本地集成方式。
+
+**12. unifi-mcp：把真实网络设备暴露给 MCP 客户端的完整案例**
+面向 UniFi（Network/Protect/Access）的 MCP server 与 Graph API 封装。
+🔗 https://github.com/sirkirby/unifi-mcp
+
+**13. google-research/harness2（暂无描述，star 增长快）**
+从命名看与 harness/评测框架相关，值得后续关注是否成为 agent 评测范式的参考实现。
+
+---
+*共 13 条，已去重并按重要性排序。主题聚焦：computer-use 基础设施、Agent Skills 生态、agent 可靠性与安全、推理成本优化。*
