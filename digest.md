@@ -4348,3 +4348,69 @@ Google 官方出品的 skills 规范与写法，覆盖其产品与技术栈，�
 
 ---
 *共 13 条，已去重并按重要性排序。主题聚焦：computer-use 基础设施、Agent Skills 生态、agent 可靠性与安全、推理成本优化。*
+
+
+## 2026-12-24 · 📡 今日 AI 播报
+
+# 今日 AI Agent 播报
+
+## 重点推荐
+
+**NVIDIA 开源计算机使用 Agent「NOCA」**  
+可在隔离目标机上操作桌面、浏览器与终端，今日 GitHub 涨星第一（+2,957），是 computer-use agent 方向目前最受关注的开源参考实现。  
+
+**WebsiteBench：Agent 能否仅靠浏览器探索重建网站？**  
+包含 70 个全栈网站的基准，要求 agent 在 16 小时内仅通过浏览器探索复刻离线站点，适合衡量长程浏览与工程落地的能力上限。  
+http://arxiv.org/abs/2612.39766v1
+
+**Busy Agents Act Like Humans：把心理学实验嵌入日常工作**  
+将经典心理学实验嵌入“日常工作任务”来评测 LLM agent，避免其凭训练记忆识破实验设置，揭示了 agent 评测中的污染与生态效度问题。  
+http://arxiv.org/abs/2612.39769v1
+
+**Helpful to the User, Harmless to Others? Web Agent 冲突场景基准**  
+在真实服务场景下构建“满足用户请求”与“不损害第三方”冲突的 web agent 基准，对 agent 安全对齐与权衡决策有直接参考价值。  
+http://arxiv.org/abs/2612.39754v1
+
+## 工程与工具
+
+**Statewright：用可视化状态机让 AI agent 更可靠**  
+显式状态机约束 agent 行为路径，减少 LLM 自由发挥导致的不可控性，适合关注 agent 可控性的读者。  
+
+**Rowboat：面向多 agent 系统的开源 IDE**  
+为多 agent 协作提供专门的开发与调试环境，值得看其如何组织 agent 编排与工具调用。  
+
+**reverse-api-engineer：把任意网站逆向为带类型的 API 客户端**  
+兼容 Claude Code、Codex、Cursor、OpenCode，可为 agent 提供网页数据接入能力，今日 +851 星。  
+
+**agentic-awesome-skills：3,925+ 可复用 Agent Skills 集合**  
+支持 Claude Code、Codex、Cursor、Gemini CLI，并提供 CLI、MCP 与插件接入，适合快速装配 agent 能力目录，今日 +546 星。  
+
+**Superlog：自动安装并可自修复 bug 的可观测性工具**  
+面向 AI 应用与 agent 的可观测性和自动修复，降低 LLM 系统调试与上下文治理成本。  
+
+**AIConsole：开源桌面 AI 编辑器**  
+把可定制工作流嵌入桌面端 AI 编辑体验，关注其 agent 与工具编排思路及本地工作流集成。  
+
+**Onyx：开源 Chat UI**  
+可作为 RAG/LLM 应用的前端对话层，值得看其开源实现与接入自有检索、模型的扩展性。  
+
+## 研究与基础设施
+
+**AI 多 agent 协作刷新 FeMoCo 变分能量证书**  
+两组 AI agent 协作收紧 FeMoCo 基态能量上界并发现新方法，是多 agent 自主科研在硬科学问题上可验证产出的案例。  
+http://arxiv.org/abs/2612.39749v1
+
+**DESA：面向 RL 专家的模型合并方法**  
+弥补现有合并技术只考虑 SFT 结构的缺口，关注 agent 与推理模型的权重合并和复用技巧。  
+http://arxiv.org/abs/2612.39741v1
+
+**MLflow：Agent/LLM/ML 的开源 AI 工程平台**  
+支持调试、评估、监控与成本控制，可作为 agent 应用的生产化观测底座。  
+https://github.com/mlflow/mlflow
+
+**vLLM：高吞吐、显存高效的 LLM 推理与服务引擎**  
+自建 agent 后端模型服务的常用基础设施。  
+
+**Streamlit：定位“agent-native”的数据应用框架**  
+值得关注其向 agent 工作流演进的新表述。  
+https://github.com/streamlit/streamlit
