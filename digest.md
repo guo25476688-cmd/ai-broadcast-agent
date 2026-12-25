@@ -4414,3 +4414,51 @@ https://github.com/mlflow/mlflow
 **Streamlit：定位“agent-native”的数据应用框架**  
 值得关注其向 agent 工作流演进的新表述。  
 https://github.com/streamlit/streamlit
+
+
+## 2026-12-25 · 📡 今日 AI 播报
+
+# 今日 AI Agent 播报
+
+## 1. 大厂官方放出 Agent Skills 仓库，context engineering 有了对照样本
+Anthropic 与 Google 同日公开 Agent Skills 仓库，可直接观察两家如何把技能与上下文封装成可复用模块，是技能生态设计的正面对照。
+
+## 2. RSIBench：首个系统评测 Agent 递归自我改进 Harness 的基准
+覆盖 context、工具、反馈编排等 harness 层面，直接命中 agent harness 与 context engineering 的核心问题。
+http://arxiv.org/abs/2612.41450v1
+
+## 3. Ramulus：从想法到闭环的长期研究多 Agent 系统
+把 agent 协作从单轮对话扩展到跨阶段持续任务，展示长期研究闭环的工程形态。
+http://arxiv.org/abs/2612.41435v1
+
+## 4. NVIDIA 开源 Computer-Use Agent：NOCA
+可在隔离机器上操作桌面、浏览器与终端，是 computer-use agent 落地路径的参考实现。
+
+## 5. LLM-as-a-Judge 偏差审计
+审计直接输出概率的 LLM 裁判中的位置/多数/权威偏差，与 agent 自动评估与反馈环节强相关。
+http://arxiv.org/abs/2612.41429v1
+
+## 6. 跨异构模拟器的 Robot-Use Agent RL 训练
+RUA-R1 在多种模拟器上做在线 RL，为 agent 训练的环境与数据扩展提供多环境范式。
+http://arxiv.org/abs/2612.41437v1
+
+## 7. Statewright：用可视化状态机约束 Agent 执行流程
+针对 agent 不可靠/跑偏问题，提供确定性编排思路。
+
+## 8. Rowboat：面向多 Agent 系统的开源 IDE
+展示 agent 编排与调试的工程化形态（YC S24）。
+
+## 9. LiteLLM：Agent/RAG 系统的模型接入基础设施
+Rust 内核 + Python SDK 的轻量 AI Gateway，统一 100+ LLM API，带成本追踪、护栏、负载均衡与日志。
+
+## 10. Superlog：自动安装的可观测性工具
+自动定位并修复 bug，对 agent 与 LLM 应用的生产监控有参考价值（YC P26）。
+
+## 11. reverse-api-engineer：把任意网站逆向成类型化 API 客户端的 Agent 工具
+兼容 Claude Code、Codex、Cursor、OpenCode，展示 agent 工具调用链的实用集成形态。
+
+## 12. 纯 Markdown 技能集：自主 ML 研究
+跨模型评审循环、想法发现、实验自动化，不锁框架、可迁移到任意 LLM agent 的技能组织范例。
+https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep
+
+## 13. 其他值得一提的开源项目
