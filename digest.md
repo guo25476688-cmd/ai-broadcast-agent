@@ -4462,3 +4462,61 @@ Rust 内核 + Python SDK 的轻量 AI Gateway，统一 100+ LLM API，带成本�
 https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep
 
 ## 13. 其他值得一提的开源项目
+
+
+## 2026-12-26 · 📡 今日 AI 播报
+
+# 今日 AI Agent 播报
+
+**1. MLflow：全链路 AI 工程与可观测性平台**
+覆盖 agent/LLM/ML 的 debug、评测、监控与成本控制，做生产级 LLM 应用评估的首选参考。
+
+**2. LiteLLM：统一模型接入网关**
+Rust 核心 + Python SDK，OpenAI 格式统一调用 100+ LLM API，内置成本追踪、护栏、负载均衡与日志，适合作为 agent 的模型路由层。
+
+**3. RSIBench：Agent Harness 自改进基准**
+首个评测 agent 改写自身上下文/工具/反馈机制的基准，直击 context engineering 与递归自改进，值得关注其评测协议与失效模式。
+
+**4. Ramulus：长周期研究多 Agent 系统**
+覆盖从提出问题到"结题"的全流程编排，展示持久状态/记忆与多 agent 协作设计。
+
+**5. Auditing LLM-as-a-Judge 偏差**
+审计判别型 LLM 对位置、多数、权威等线索的偏差——凡用 LLM judge 做 agent/RAG 评估都应参考其偏差清单。
+
+**6. Statewright：用状态机约束 Agent 行为**
+将 agent 流程建模为显式可视化状态机，提升可预测性与可靠性，agent 编排可控性方案。
+
+**7. RUA-R1：跨异构仿真器的机器人 Agent RL**
+把在线 RL 扩展到多个异构仿真器，无需教师示范，关注跨环境泛化与训练管线设计。
+
+**8. Rowboat：多 Agent 开源 IDE**
+可视化、可调试的多 agent 开发环境，适合对比多 agent 编排工具。
+
+**9. Hermes Agent（今日 +283 stars）**
+NousResearch 官方"会随你成长"的 agent 项目，值得看其架构与可扩展性设计。
+
+**10. vLLM：高吞吐 LLM 推理引擎**
+显存高效的服务引擎，自建 RAG/agent 后端部署模型的事实标准。
+
+**11. Looped Weight-Space Programming**
+让 LLM 把算法单步"写进"权重、由循环 transformer 执行，是长程算法推理少用上下文的替代思路。
+http://arxiv.org/abs/2612.41432v1
+
+**12. Reverse API Engineer：网站逆向为类型化 API**
+兼容 Claude Code / Codex / Cursor / OpenCode，体现 coding agent 在工具生成与数据采集中的落地。
+
+**13. Superlog：自动安装的 Agent 观测性工具**
+主打 agent/应用可观测性与自动修复，关注线上质量保障。
+
+**14. AIConsole：可定制工作流的桌面 AI 编辑器**
+本地桌面 agent/工作流工具，关注其上下文管理与工具调用设计。
+
+**15. Onyx：开源可自托管聊天 UI**
+常见于 RAG/agent 应用前端与接入层，适合评估替代方案。
+
+**16. Agent Sprite Forge：Skill 化能力封装样例**
+以 agent skills 形式把需求转成 2D 游戏素材乃至可玩网页游戏，有趣的能力注入示例。
+https://github.com/0x0funky/agent-sprite-forge
+
+---
+*已去重合并：原 arxiv/github/hackernews 各条独立项按主题（可观测性、模型接入、agent 自改进、编排工具、评测偏差、训练管线）重排，无重复条目。*
