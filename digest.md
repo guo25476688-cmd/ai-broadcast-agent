@@ -4520,3 +4520,67 @@ https://github.com/0x0funky/agent-sprite-forge
 
 ---
 *已去重合并：原 arxiv/github/hackernews 各条独立项按主题（可观测性、模型接入、agent 自改进、编排工具、评测偏差、训练管线）重排，无重复条目。*
+
+
+## 2026-12-27 · 📡 今日 AI 播报
+
+# 📰 今日 AI Agent 播报
+
+## 🔬 研究前沿
+
+**1. RSIBench：AI Agent 能否递归改进自身 Harness？**
+评测 agent harness（上下文、工具、反馈的编排层）能否被 AI 自身递归改进，直击 agent 与 context engineering 的核心可演进性问题。
+
+**2. Auditing LLM-as-a-Judge Biases in Decision Models**
+系统审计 LLM 裁判在位置、多数、权威等线索下的偏差及其对决策阈值的影响，对用 LLM 做评测或路由的 agent 系统有直接参考价值。
+
+**3. Ramulus：从灵感到闭环的持续研究多 Agent 系统**
+覆盖从提出研究问题到最终闭环的长周期多 agent 系统，展示多 agent 在持续性与状态积累上的设计。
+
+**4. RUA-R1：跨异构模拟器的机器人操作 Agent 强化学习**
+在异构模拟器上用在线 RL 训练机器人操作 agent，规模化扩展与跨环境泛化的方法值得关注。
+
+**5. Looped Weight-Space Programming：LLM 写入权重的长程算法推理**
+让 LLM 把算法单步写入权重并用循环 transformer 迭代执行，是绕开上下文长度限制做长程推理的替代路径。
+
+## 🛠️ 工具与基础设施
+
+**6. Future AGI：Agent 观测与评测一体化平台**
+开源端到端平台，覆盖 tracing、evals、simulations、datasets、gateway、guardrails，可自托管。
+🔗 https://github.com/future-agi/future-agi
+
+**7. Statewright：用可视化状态机约束 LLM Agent 行为**
+针对"agent 可靠性"痛点的工程化方案，值得看状态机如何与 tool calling 结合。
+
+**8. Rowboat：面向多 Agent 系统的开源 IDE**
+把 agent 编排、调试和代码编辑放在同一界面，可作为构建 multi-agent 工作流的基础设施候选。
+
+**9. Inspect AI：权威机构出品的 LLM 评测框架**
+由英国政府 AI 安全机构（UKGovernmentBEIS）维护，适合做 agent 评测基线。
+🔗 https://github.com/UKGovernmentBEIS/inspect_ai
+
+**10. MinerU：复杂文档转 LLM-ready 数据**
+把 PDF/Office 等复杂文档转成 markdown/JSON，是 agentic 工作流前置数据清洗的关键环节。
+🔗 https://github.com/opendatalab/MinerU
+
+## 💡 应用与参考
+
+**11. Microsoft GraphRAG：图结构 RAG 代表性实现**
+模块化图结构 RAG 系统，用知识图谱增强检索，RAG 进阶方案的标杆。
+🔗 https://github.com/microsoft/graphrag
+
+**12. reverse-api-engineer：把任意网站逆向为类型化 API Client**
+可直接接入 Claude Code、Codex、Cursor，为 agent 扩展工具能力的实用 skill。
+
+**13. Onyx：开源 Chat UI**
+可接任意 LLM/检索后端，适合作为 RAG 或 agent 应用的自建前端层。
+
+**14. AIConsole：可自定义工作流的桌面 AI 编辑器**
+关注其如何在本地环境组织 prompt/工具/上下文，对 context engineering 有参考价值。
+
+**15. Horizon：AI 驱动的个人新闻雷达**
+中英文每日简报，展示 LLM agent 做信息聚合与摘要的完整应用形态。
+🔗 https://github.com/Thysrael/Horizon
+
+---
+**今日主线**：agent 的"可评测性"与"可靠性"成为焦点——从 RSIBench 的自我改进 harness、LLM-as-Judge 偏差审计，到 Statewright 的状态机约束、Future AGI 与 Inspect AI 的评测基建，工具链正在向"可观测、可约束、可度量"收敛。
